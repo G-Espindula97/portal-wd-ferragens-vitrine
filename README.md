@@ -37,6 +37,10 @@ e a WD Ferragens recebe, responde e acompanha tudo por um painel administrativo 
 | **Esqueci minha senha** com link por e-mail e espera crescente | **Alertas** de pedido de nova senha, com pop-up no painel |
 | **Compra em massa** em planilha e **relatórios de compra** do gestor | **PDF do pedido** com o cadastro completo do cliente |
 | **Minha empresa**: o gestor convida e gerencia os colaboradores | Aprovação **uma vez por empresa** e papel de cada pessoa (gestor/comprador) |
+| **Acompanhe seu pedido**: linha do tempo da separação até a entrega | **Expedição** por etapas: aprovação, separação, conferência, rota e entrega |
+| **Seu vendedor** no WhatsApp, direto do portal | **Entrega no celular** com fotos e **assinatura** do recebedor (QR ou WhatsApp) |
+| No carrinho, escolher **quais cores enviar agora** | **Romaneio em PDF**, **etiquetas** com editor de modelo e **transportadoras** |
+| Aviso do que mudou na **política de privacidade e termos** | **Logs do sistema**, **site em manutenção**, menu por grupos e **ver como cliente** |
 | Pedido lançado **pela equipe** em nome do cliente | **CRM**, **cargos personalizados** e **estoque por setor** (kanban, perdas, erros) |
 
 ---
@@ -298,6 +302,58 @@ para conferência — com link para o pedido e para o lançamento da correção.
 No **celular**, as tabelas viram cartões — nada de arrastar a tela para o lado.
 <p align="center"><img src="docs/telas/70-estoque-celular.jpg" alt="Estoque no celular" width="360"></p>
 
+### Menu por grupos
+O menu da equipe ficou organizado em **grupos** — Vendas, Cadastros, Relatórios e Sistema —, cada um com a sua página de atalhos.
+Cada pessoa vê só o que o cargo dela permite.
+<p align="center"><img src="docs/telas/71-menu-vendas.jpg" alt="Grupo Vendas do menu" width="860"></p>
+<p align="center"><img src="docs/telas/86-menu-cadastros.jpg" alt="Grupo Cadastros do menu" width="860"></p>
+
+### Expedição: do orçamento aprovado à entrega
+Um **quadro por etapas** mostra todos os pedidos: orçamento recebido, aprovado, em separação, conferência, em rota e entregue.
+Cada pedido mostra **quem já visualizou**, e a aprovação registra **com quem a equipe falou e por onde** (WhatsApp, telefone, e-mail).
+<p align="center"><img src="docs/telas/72-expedicao-quadro.jpg" alt="Quadro da expedição por etapas" width="860"></p>
+
+**Separação por volumes e por cor**: itens que ficam para depois exigem motivo, e o pedido com várias cores (8.1, 8.2…)
+anda **como um envio só**. Na **conferência**, cada volume é conferido; divergências ficam registradas e é possível
+**voltar uma etapa** — sempre com motivo, na linha do tempo e nos logs. O **peso pela balança** é opcional.
+<p align="center"><img src="docs/telas/73-expedicao-conferencia.jpg" alt="Conferência dos volumes" width="860"></p>
+<p align="center"><img src="docs/telas/74-expedicao-em-rota.jpg" alt="Pedido em rota" width="860"></p>
+
+**Entrega pelo celular**: marcar os volumes (caixinhas, leitor ou câmera), **fotos obrigatórias** e **assinatura do recebedor**
+com nome e documento — por QR code, link no WhatsApp ou no próprio aparelho. Para transportadora: frete CIF/FOB, placa e CT-e.
+<p align="center"><img src="docs/telas/90-entrega-celular.jpg" alt="Entrega pelo celular" width="360"></p>
+<p align="center"><img src="docs/telas/75-expedicao-entregue.jpg" alt="Pedido entregue com fotos e assinatura" width="860"></p>
+
+**Romaneio em PDF** e **etiquetas** para impressora térmica (100×50 mm), com **editor de modelos** e prévia ao vivo.
+<p align="center"><img src="docs/telas/76-romaneio.jpg" alt="Romaneio em PDF" width="860"></p>
+<p align="center"><img src="docs/telas/77-etiquetas-imprimir.jpg" alt="Etiquetas dos volumes" width="860"></p>
+<p align="center"><img src="docs/telas/79-etiqueta-editor.jpg" alt="Editor de modelo de etiqueta" width="860"></p>
+<p align="center"><img src="docs/telas/78-etiquetas-modelos.jpg" alt="Modelos de etiqueta" width="860"></p>
+
+Cadastro de **transportadoras** e **ajustes** da expedição (etapas, avisos ao cliente, balança).
+<p align="center"><img src="docs/telas/80-transportadoras.jpg" alt="Transportadoras" width="860"></p>
+<p align="center"><img src="docs/telas/81-expedicao-ajustes.jpg" alt="Ajustes da expedição" width="860"></p>
+
+### Acompanhe seu pedido (cliente)
+O cliente vê a **linha do tempo** do pedido — aprovado, separação, conferência, saiu para entrega, entregue — e recebe avisos a cada etapa.
+<p align="center"><img src="docs/telas/91-cliente-linha-do-tempo.jpg" alt="Linha do tempo do pedido para o cliente" width="860"></p>
+
+Quando a política de privacidade ou os termos mudam, o cliente aceita de novo vendo **o que mudou**.
+<p align="center"><img src="docs/telas/92-aceite-o-que-mudou.jpg" alt="Aceite com o que mudou nos termos" width="860"></p>
+
+### Equipe, ver como cliente e sistema
+A **equipe** é cadastrada pela T.I., com cargo, vendedor responsável e aniversários. **Ver como cliente** mostra o portal
+exatamente como uma empresa (ou um setor) enxerga.
+<p align="center"><img src="docs/telas/87-equipe.jpg" alt="Equipe" width="860"></p>
+<p align="center"><img src="docs/telas/89-ver-como-cliente.jpg" alt="Ver como cliente" width="860"></p>
+
+**Logs do sistema** (só T.I.): quem fez o quê e quando, com filtros e exportação em Excel, guardados por 2 anos.
+**Site em manutenção**: a T.I. liga um aviso para os clientes, com prévia da tela.
+<p align="center"><img src="docs/telas/85-menu-sistema.jpg" alt="Grupo Sistema do menu" width="860"></p>
+<p align="center"><img src="docs/telas/82-logs.jpg" alt="Logs do sistema" width="860"></p>
+<p align="center"><img src="docs/telas/83-manutencao-ajustes.jpg" alt="Ajustes do site em manutenção" width="860"></p>
+<p align="center"><img src="docs/telas/84-manutencao-tela.jpg" alt="Tela de manutenção vista pelo cliente" width="860"></p>
+
 ## Funcionalidades em detalhe
 
 - **Cadastro de empresas** com validação de **CNPJ**, WhatsApp e endereço; quem cadastra vira **gestor** e a WD aprova a empresa **uma vez**.
@@ -321,7 +377,14 @@ No **celular**, as tabelas viram cartões — nada de arrastar a tela para o lad
 - **Importar seu pedido:** planilha .xlsx/.csv lida pelo código, quantidade e cor, com conferência antes do carrinho.
 - **Relatórios de compra do gestor:** totais, compras por mês, itens e cores mais comprados, por pessoa e itens de recompra.
 - **Endereço em campos com busca de CEP** e **PDF do pedido com o cadastro completo** do cliente.
-- **Carrinhos parados:** aviso para a equipe com 1 e 2 dias sem envio, itens e valor do carrinho e WhatsApp com mensagem pronta.
+- **Carrinhos parados:** aviso para a equipe com 1 e 2 dias sem envio, itens e valor do carrinho e WhatsApp com mensagem pronta;
+  no CRM, abas por dia e contato antecipado.
+- **Expedição:** quadro por etapas, "visualizado por", aprovação com canal e contato, separação por volume e cor, conferência com
+  divergência, voltar etapa com motivo obrigatório, entrega no celular com fotos e assinatura, romaneio, etiquetas e transportadoras;
+  envios com várias cores andam como um pedido só e os avisos ao cliente saem uma vez.
+- **WhatsApp por vendedor:** cada cliente fala com o seu vendedor; o portal mostra "Seu vendedor" com o botão de conversa.
+- **Carrinho por cor:** o cliente escolhe quais cores enviar agora e deixa as outras no carrinho.
+- **Logs do sistema** com filtros e Excel, **site em manutenção** e **ver como cliente/setor** para a equipe de T.I.
 - **Alertas para a equipe:** menu Alertas com contador, pop-up no painel com ações rápidas, lembrete em 10 minutos,
   histórico de resolvidos e aviso no WhatsApp.
 - **LGPD:** política de privacidade e termos de uso com aceite registrado, download dos próprios dados e exclusão de conta
